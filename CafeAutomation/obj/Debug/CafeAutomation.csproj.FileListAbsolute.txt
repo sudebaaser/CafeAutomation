@@ -1,0 +1,24 @@
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.csproj.AssemblyReference.cache
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.csproj.CoreCompileInputs.cache
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\bin\Debug\CafeAutomation.exe.config
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\bin\Debug\CafeAutomation.exe
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\bin\Debug\CafeAutomation.pdb
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.dll
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.xml
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAuto.587EFB33.Up2Date
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.exe
+C:\Users\syden\.gemini\antigravity\scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.pdb
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\bin\Debug\CafeAutomation.exe.config
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\bin\Debug\CafeAutomation.exe
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\bin\Debug\CafeAutomation.pdb
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.dll
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.xml
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.csproj.AssemblyReference.cache
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.csproj.CoreCompileInputs.cache
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAuto.587EFB33.Up2Date
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.exe
+C:\Users\sude nur\Desktop\antigravity scratch\CafeAutomation\CafeAutomation\obj\Debug\CafeAutomation.pdb

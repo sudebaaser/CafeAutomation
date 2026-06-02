@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\sql\\databasesetup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\sql\\databasesetup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\forms\\orderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\forms\\orderform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\forms\\orderform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\forms\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|C:\\Users\\sude nur\\Desktop\\CafeAutomation\\cafeautomation\\data\\cafedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\data\\cafedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|C:\\Users\\sude nur\\Desktop\\CafeAutomation\\cafeautomation\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|c:\\users\\sude nur\\desktop\\cafeautomation\\cafeautomation\\sql\\databasesetup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|CafeAutomation\\CafeAutomation.csproj|solutionrelative:cafeautomation\\sql\\databasesetup.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Program.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Program.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Program.cs",
+              "RelativeToolTip": "CafeAutomation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:12:13.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseSetup.sql ",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\SQL\\DatabaseSetup.sql",
+              "RelativeDocumentMoniker": "CafeAutomation\\SQL\\DatabaseSetup.sql",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\SQL\\DatabaseSetup.sql",
+              "RelativeToolTip": "CafeAutomation\\SQL\\DatabaseSetup.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-02T09:10:54.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Product.cs",
+              "RelativeToolTip": "CafeAutomation\\Models\\Product.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:10:17.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Order.cs",
+              "RelativeToolTip": "CafeAutomation\\Models\\Order.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:09:36.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Customer.cs",
+              "RelativeToolTip": "CafeAutomation\\Models\\Customer.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwCYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:08:50.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Models\\Category.cs",
+              "RelativeToolTip": "CafeAutomation\\Models\\Category.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:08:32.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\OrderForm.Designer.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Forms\\OrderForm.Designer.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\OrderForm.Designer.cs",
+              "RelativeToolTip": "CafeAutomation\\Forms\\OrderForm.Designer.cs",
+              "ViewState": "AgIAAPMAAAAAAAAAAAAYwPMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:07:21.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\OrderForm.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Forms\\OrderForm.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\OrderForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "CafeAutomation\\Forms\\OrderForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T09:07:13.448Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Forms\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\MainForm.Designer.cs",
+              "RelativeToolTip": "CafeAutomation\\Forms\\MainForm.Designer.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAYwAoBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:57:06.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Forms\\MainForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "CafeAutomation\\Forms\\MainForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T08:55:21.905Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\packages.config",
+              "RelativeDocumentMoniker": "CafeAutomation\\packages.config",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\packages.config",
+              "RelativeToolTip": "CafeAutomation\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-30T14:06:51.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\App.config",
+              "RelativeDocumentMoniker": "CafeAutomation\\App.config",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\App.config",
+              "RelativeToolTip": "CafeAutomation\\App.config",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-30T14:02:48.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CafeDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Data\\CafeDbContext.cs",
+              "RelativeDocumentMoniker": "CafeAutomation\\Data\\CafeDbContext.cs",
+              "ToolTip": "C:\\Users\\sude nur\\Desktop\\CafeAutomation\\CafeAutomation\\Data\\CafeDbContext.cs",
+              "RelativeToolTip": "CafeAutomation\\Data\\CafeDbContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwDMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T13:58:43.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
